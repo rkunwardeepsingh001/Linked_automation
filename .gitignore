@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+ENV/
+*.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Selenium files
+chrome-profile/
+selenium-screenshots/
+
+# Project-specific
+OPENAI_API_KEY
+li_at_cookie.txt
+
+# Local config
+config.local.json
+*.token
+.env.local
